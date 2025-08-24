@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+nav{
+    text-align: right;
+    position: sticky;
+    top :0;
+    padding: 15px 20px;
+    z-index: 1000;
+    
+    
+    
+    
+    
+    
+    
+    
+}
+nav a{
+    color: #333;
+    margin: 0  20px;
+    
+    font-size: 30px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;/* التغيرات شوي شوي*/
+    
+    
+    
+
+    
+
+}
+.div-v{
+    display: flex;
+    
+  
+    .video-v{
+        display: flex;
+        justify-content: right;
+        justify-items: right;
+    }
+}
+.div-v video{
+
+
+
+    width: 50%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 10%;
+    box-shadow:0 4px 12px;
+    margin: 50px;
+    
+
+}
+nav a:hover{
+    background-color: #ff9800;
+    color:#000;
+    text-decoration: none;
+}
+
+header{
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+section{
+    padding: 50px 20px;
+
+}
+#about{
+    background-color: #f4f4f4;
+}
+#project{
+    background-color: #e2e2e2;
+}
+#contact{
+    background-color: d1d1d1;
+}
